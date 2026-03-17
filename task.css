@@ -1,0 +1,57 @@
+h1 {
+    background-color: gold;
+    font-size: 50px;
+    font-weight: 800;
+    position: relative;
+    bottom: 90px;
+    left: 90px;
+    margin-right: 750px;
+
+}
+
+.P {
+    position: relative;
+    bottom: 120px;
+    margin-right: 900px;
+}
+
+h2 {
+    color: whitesmoke;
+    font-size: 50px;
+    font-weight: bolder;
+    position: relative;
+    bottom: 170px;
+    left: 90px;
+
+}
+
+body {
+    background-color: cornflowerblue;
+    color: whitesmoke;
+}
+
+i {
+    position: relative;
+    left: 235px;
+    bottom: 80px;
+}
+
+.image {
+    position: relative;
+    left: 50%;
+    bottom: 50px;
+}
+
+.content1 {
+    position: relative;
+    left: 80px;
+    top: 50px;
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.special {
+    position: relative;
+    top: 25px;
+}
