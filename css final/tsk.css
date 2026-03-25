@@ -1,0 +1,173 @@
+.intro {
+    margin-left: 550px;
+}
+
+.intro p {
+    font-size: x-small;
+    position: relative;
+    left: 35px;
+    top: 20px;
+}
+
+.blocks {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 150px;
+}
+
+.block1 {
+    border-radius: 15px;
+}
+
+.block1 img {
+    width: 300px;
+    height: 150px;
+}
+
+.block1 button {
+    position: relative;
+    bottom: 140px;
+    background-color: rgb(185, 144, 223);
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+
+.block1 h3 {
+    position: relative;
+    bottom: 40px;
+}
+
+.stars {
+    margin-left: 150px;
+    position: relative;
+    bottom: 35px;
+}
+
+.block2 {
+    border-radius: 15px;
+
+}
+
+.block2 img {
+    width: 300px;
+    height: 150px;
+}
+
+.block2 button {
+    position: relative;
+    bottom: 140px;
+    background-color: rgb(185, 144, 223);
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+
+.block2 h3 {
+    position: relative;
+    bottom: 40px;
+}
+
+.block3 {
+    border-radius: 15px;
+
+}
+
+.block3 img {
+    width: 300px;
+    height: 150px;
+}
+
+.block3 h3 {
+    position: relative;
+    bottom: 30px;
+}
+
+.info {
+    display: flex;
+    gap: 15px;
+}
+
+.footer img {
+    height: 40px;
+    width: 50px;
+    border-radius: 20px;
+}
+
+.upper {
+    background-color: blueviolet;
+    color: white;
+    padding: 20px 60px;
+    opacity: 0.8;
+}
+
+.container {
+    background-image: url(image4.jfif);
+    background-repeat: repeat;
+    background-size: cover;
+}
+
+.list {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 300px;
+    position: relative;
+    bottom: 100px;
+}
+
+.list1 a {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+
+.list1 {
+    display: flex;
+    gap: 10px;
+}
+
+.list2 a {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+
+.list2 {
+    display: flex;
+    gap: 10px;
+}
+
+.upper .content {
+    margin-left: 400px;
+}
+
+.content h3 {
+    font-size: 40px;
+}
+
+.content button {
+    background-color: hotpink;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    position: relative;
+    left: 50px;
+}
+
+.logo i {
+    position: relative;
+    top: 40px;
+    right: 40px;
+}
+
+.logo p {
+    position: relative;
+    bottom: 15px;
+    font-size: small;
+}
+
+.logo {
+    position: relative;
+    bottom: 20px;
+}
